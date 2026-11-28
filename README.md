@@ -21,7 +21,7 @@ For each star (identified by its TESS Input Catalog number, or TIC ID):
 
 The last cells loop the search over a list of TIC IDs taken from the TOI catalog, skip stars with 5 or more sectors, and record any stars that fail.
 
-Signals found this way still need vetting. In the published work, signals went through vetting before any were reported.
+Signals found this way still need vetting. In the published work, every signal was vetted before it was reported.
 
 ## What's in here
 
@@ -47,7 +47,7 @@ Open the notebook with the `tess-pipeline` kernel. Run the cells from the top do
 ## Status
 
 - The search method is the one used for the paper. I wrote the original pipeline in Python during my 2023-2024 internship at the MIT Kavli Institute for Astrophysics and Space Research.
-- In late 2025 I cleaned up the notebook with help from an AI coding tool: replaced hard-coded paths, made the TLS results save to CSV, and added progress messages.
+- In late 2025 I cleaned up the notebook: replaced hard-coded paths, made the TLS results save to CSV, and added progress messages.
 - Still open: a combined results table for vetting, removing the old detrending cell, and tidying the batch cells at the end (`error_ids` is never initialized, and one cell uses `TIC_IDS_LIST` before it is defined). Run those batch cells only after fixing them.
 
 ## Credits

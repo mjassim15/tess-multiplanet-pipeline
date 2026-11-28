@@ -50,19 +50,19 @@ pip install lightkurve wotan transitleastsquares
 
 ---
 
-## Step 5: Install Jupyter Kernel (for Cursor)
+## Step 5: Install Jupyter Kernel
 
 ```bash
 python -m ipykernel install --user --name=tess-pipeline
 ```
 
-**What this does:** Makes this environment available as a kernel in Cursor
+**What this does:** Makes this environment available as a kernel in your notebook editor (for example VS Code or JupyterLab)
 
 ---
 
-## Step 6: Select Kernel in Cursor
+## Step 6: Select the Kernel in Your Editor
 
-1. Open your notebook in Cursor
+1. Open the notebook in your editor
 2. Look at the top-right corner of the notebook
 3. Click on the kernel selector (might say "Select Kernel" or show current kernel)
 4. Choose **"tess-pipeline"** from the list
@@ -73,7 +73,7 @@ python -m ipykernel install --user --name=tess-pipeline
 
 Run Cell 0 in your notebook. It should complete without errors.
 
-If you see import errors, the packages didn't install correctly - let me know.
+If you see import errors, the packages didn't install correctly. See Troubleshooting below.
 
 ---
 
@@ -98,9 +98,9 @@ If this works, your environment is ready!
 - Try: `conda install -c conda-forge pandas numpy matplotlib scipy astropy`
 - Then: `pip install lightkurve wotan transitleastsquares`
 
-**If kernel doesn't appear in Cursor:**
+**If the kernel doesn't appear in your editor:**
 - Make sure you ran Step 5
-- Restart Cursor
+- Restart the editor
 - Try selecting kernel again
 
 
